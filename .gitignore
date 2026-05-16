@@ -1,0 +1,6 @@
+.DS_Store
+.vendor/
+.verify/
+__pycache__/
+*.pyc
+*.cache.json
